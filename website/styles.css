@@ -129,6 +129,7 @@ h1, h2 {
 /* Android visitors tap the Play button instead (class set in <head>) */
 .is-android .qr { display: none; }
 .specs { margin-top: 18px; font-family: var(--font-mono); font-size: 12.5px; color: var(--dim); }
+.specs strong { color: var(--text); font-weight: 500; }
 
 /* ── SECTIONS ── */
 .section { padding: 88px 0; border-top: 1px solid var(--line); }

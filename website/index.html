@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DevMirror — View Localhost &amp; Live Server on Your Phone</title>
-  <meta name="description" content="View VS Code Live Server, Vite, Next.js or any localhost site on your Android phone in one tap. DevMirror finds dev servers on your Wi-Fi. No IP typing.">
+  <meta name="description" content="Free Android app to view VS Code Live Server, Vite, Next.js or any localhost site on your phone in one tap. Finds dev servers on your Wi-Fi. No IP typing.">
   <link rel="canonical" href="https://devmirror.red-rope.in/">
   <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1">
   <meta name="theme-color" content="#000000">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="DevMirror">
   <meta property="og:title" content="DevMirror — View Localhost &amp; Live Server on Your Phone">
-  <meta property="og:description" content="Open your local dev server on your Android phone in one tap. No IP addresses, no config.">
+  <meta property="og:description" content="Free Android app that opens your local dev server on your phone in one tap. No IP addresses, no config.">
   <meta property="og:url" content="https://devmirror.red-rope.in/">
   <meta property="og:image" content="https://devmirror.red-rope.in/og.png">
   <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
   <meta property="og:video" content="https://www.youtube.com/embed/jhUqn0RXh7I">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="DevMirror — View Localhost &amp; Live Server on Your Phone">
-  <meta name="twitter:description" content="Open your local dev server on your Android phone in one tap. No IP addresses, no config.">
+  <meta name="twitter:description" content="Free Android app that opens your local dev server on your phone in one tap. No IP addresses, no config.">
   <meta name="twitter:image" content="https://devmirror.red-rope.in/og.png">
   <link rel="icon" type="image/png" href="logo.png">
   <link rel="apple-touch-icon" href="logo.png">
@@ -56,13 +56,14 @@
       {
         "@type": "MobileApplication",
         "name": "DevMirror",
-        "description": "Android app that finds local dev servers (VS Code Live Server, Vite, Next.js, Django, Flask) on your Wi-Fi and opens them on your phone in one tap.",
+        "description": "Free Android app that finds local dev servers (VS Code Live Server, Vite, Next.js, Django, Flask) on your Wi-Fi and opens them on your phone in one tap.",
         "operatingSystem": "Android 8.0+",
         "applicationCategory": "DeveloperApplication",
         "softwareVersion": "1.0",
         "downloadUrl": "https://play.google.com/store/apps/details?id=com.devmirror.dev_mirror",
         "image": "https://devmirror.red-rope.in/logo.png",
         "url": "https://devmirror.red-rope.in/",
+        "isAccessibleForFree": true,
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "publisher": { "@id": "https://devmirror.red-rope.in/#org" }
       },
@@ -94,6 +95,11 @@
             "@type": "Question",
             "name": "My dev server isn't showing up. What should I check?",
             "acceptedAnswer": { "@type": "Answer", "text": "Make sure the server listens on the network (0.0.0.0 or --host), both devices are on the same Wi-Fi (guest networks often block device-to-device traffic), and your firewall allows the port. You can also enter the IP manually or connect over USB with adb reverse." }
+          },
+          {
+            "@type": "Question",
+            "name": "Is DevMirror free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes, DevMirror is free to use. There are no ads and you don't need an account. Install it from Google Play and start scanning." }
           },
           {
             "@type": "Question",
@@ -131,7 +137,7 @@
           <iframe src="https://www.youtube-nocookie.com/embed/jhUqn0RXh7I?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=jhUqn0RXh7I&amp;playsinline=1&amp;rel=0" title="DevMirror promo video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
 
-        <p class="lead">DevMirror finds the dev servers running on your Wi-Fi (Live Server, Vite, Next.js, Django) and opens them on your Android phone in one tap.</p>
+        <p class="lead">DevMirror is a free Android app that finds the dev servers running on your Wi-Fi (Live Server, Vite, Next.js, Django) and opens them on your phone in one tap.</p>
 
         <div class="get" id="get">
           <a href="https://play.google.com/store/apps/details?id=com.devmirror.dev_mirror" class="btn btn-lg" rel="noopener">
@@ -143,7 +149,7 @@
             <span><strong>On your computer?</strong>Scan with your Android phone<br>to install from Google Play.</span>
           </div>
         </div>
-        <p class="specs">Free &middot; v1.0 &middot; Android 8.0+ &middot; No account, no tracking</p>
+        <p class="specs"><strong>Free to use</strong> &middot; v1.0 &middot; Android 8.0+ &middot; No account, no tracking</p>
       </div>
     </section>
 
@@ -226,6 +232,10 @@
           <details>
             <summary>My dev server isn't showing up.</summary>
             <p>Make sure the server listens on the network (see the table above), both devices are on the same Wi-Fi (guest networks often block device-to-device traffic), and your firewall allows the port. You can also enter the IP manually or connect over USB.</p>
+          </details>
+          <details>
+            <summary>Is DevMirror free?</summary>
+            <p>Yes, DevMirror is free to use. There are no ads and you don't need an account. <a href="#get">Install it from Google Play</a> and start scanning.</p>
           </details>
           <details>
             <summary>Does DevMirror collect any data?</summary>
