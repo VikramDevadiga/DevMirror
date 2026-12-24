@@ -80,7 +80,7 @@ h1, h2 {
   border-bottom: 1px solid var(--line);
 }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 60px; }
-.brand img { height: 32px; width: auto; }
+.brand img { height: 22px; width: auto; }
 
 /* ── HERO ── */
 .hero { padding: 36px 0 80px; text-align: center; }
@@ -229,7 +229,7 @@ td { color: var(--muted); }
 /* ── FOOTER ── */
 .footer { border-top: 1px solid var(--line); padding: 40px 0; }
 .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px; }
-.footer-logo { height: 28px; width: auto; }
+.footer-logo { height: 20px; width: auto; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 .footer-links a, .footer-note a { color: var(--muted); font-size: 13.5px; text-decoration: none; }
 .footer-links a:hover, .footer-note a:hover { color: var(--text); }
@@ -349,7 +349,7 @@ td { color: var(--muted); }
 @media (max-width: 480px) {
   .wrap { padding: 0 16px; }
   .qr { flex-direction: column; gap: 14px; padding: 16px 20px 18px; text-align: center; }
-  .brand img { height: 28px; }
+  .brand img { height: 20px; }
   th, td { padding: 12px 14px; }
   .commands tr { display: grid; grid-template-columns: 1fr auto; }
   .commands th { grid-column: 1; padding-bottom: 0; border-bottom: 0; }
