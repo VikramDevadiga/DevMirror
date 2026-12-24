@@ -68,6 +68,16 @@ void main() {
       expect(remaining.first.id, 'conn1');
     });
 
+    test('Onboarding starts incomplete and persists once completed', () async {
+      expect(storageService.hasCompletedOnboarding(), isFalse);
+
+      await storageService.setOnboardingCompleted();
+      expect(storageService.hasCompletedOnboarding(), isTrue);
+
+      final reloaded = await ConnectionStorageService.init();
+      expect(reloaded.hasCompletedOnboarding(), isTrue);
+    });
+
     test('ThemeMode persistence works correctly', () async {
       expect(storageService.getThemeMode(), ThemeMode.system);
 

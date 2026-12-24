@@ -37,6 +37,7 @@ Whether you're developing on **Vite, Next.js, Live Server, Flask, Django, Angula
 - 🔌 **USB ADB Reverse Support**: Test with ultra-low latency over USB cable (`adb reverse tcp:<port> tcp:<port>`) without even needing Wi-Fi.
 - 🎯 **Automatic HTML Title Fetching**: Automatically labels detected servers with the live HTML `<title>` of your project.
 - 💾 **Connection History & Storage**: Easily save and manage recent connections with quick-reconnect and swipe-to-delete.
+- 🧭 **Quick Tour**: A short first-run walkthrough of what DevMirror does and how to connect, replayable anytime from **How to Connect**.
 - 🌗 **Dark & Light Mode**: Clean, developer-tailored UI with custom mono typography and fluid theme switching.
 
 ---
@@ -111,6 +112,7 @@ lib/
 ├── screens/
 │   ├── connect_screen.dart             # Main dashboard & live auto-discovery
 │   ├── help_screen.dart                # Connection guides & instructions
+│   ├── onboarding_screen.dart          # First-run tour (replayable from Help)
 │   └── webview_screen.dart             # Fallback in-app webview
 ├── services/
 │   ├── browser_service.dart            # Chrome Custom Tabs & URL launcher
